@@ -54,7 +54,18 @@ john --show myhashes.txt
 4. **Password Recovery** – Successfully cracked passwords are displayed.
 
 ## OUTPUT:
-Cracked Passwords from Hash File
+Create a Password-Protected ZIP File
+
+<img width="585" height="145" alt="image" src="https://github.com/user-attachments/assets/29a671e7-a6f6-423b-a862-5b7a2edeef85" />
+
+
+Crack the ZIP Password using John
+
+<img width="427" height="110" alt="image" src="https://github.com/user-attachments/assets/d2d474ba-6e01-416e-b8ee-ca0a6086fb1f" />
+
+<img width="1407" height="291" alt="image" src="https://github.com/user-attachments/assets/97221516-f10d-4640-b872-ee4c9acf74a7" />
+
+<img width="801" height="131" alt="image" src="https://github.com/user-attachments/assets/487f869a-c40a-4d21-9f1a-1c30e2122d71" />
 
 ## RESULT:
 The password hashes were successfully cracked using John the Ripper.
